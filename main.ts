@@ -4,7 +4,7 @@ import { join } from "node:path";
 // One original programmer one-liner. Deterministic: the program always
 // writes exactly this text.
 const JOKE =
-  "I deployed on Friday and spent the weekend refreshing the dashboard like it owed me money.";
+  "I deployed on Friday and spent the weekend refreshing prod like it owed me rent.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR;
 if (!outDir) {
